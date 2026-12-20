@@ -50,10 +50,13 @@ Sentiment ingestion feeds a fine-tuned **FinBERT (F1 0.962)**, which produces tr
 A SWE-bench-style agent built on Gemma 4 with Google ADK. Given a GitHub-style issue and a frozen repo, it localizes the bug, edits with harness tools and submits a patch that must pass hidden tests (Kaggle competition).
 
 ### [Road Damage Detection](https://github.com/SawantTej2912/road_damage_detection): lightweight CV under a strict protocol
+**▶ [Live demo](https://huggingface.co/spaces/SawantTej/road-damage-detection)** · [Model weights](https://huggingface.co/SawantTej/road-damage-yolo)
+
 Crack and pothole detection on RDD2022 (**36K images, 6 countries**), with validation-only model selection and a one-shot frozen test.
 - The research question was which single change helps a nano YOLO most per unit of compute. The answer was 800px input.
 - Final model: YOLO11n @ 800px, **test mAP@0.5 0.530** at **9.9 ms** on a T4.
-- *PyTorch · Ultralytics YOLO · Streamlit · pytest*
+- The demo runs the model **entirely in your browser** with ONNX Runtime Web, so uploaded photos never leave the device.
+- *PyTorch · Ultralytics YOLO · ONNX Runtime Web · Hugging Face · pytest*
 
 ### [LinkedIn Agentic Platform](https://github.com/SawantTej2912/linkedin-agentic-ai-platform): distributed systems + AI agents
 A LinkedIn-style platform with member and recruiter workflows, event-driven analytics and polyglot persistence. Its LangGraph agents (Llama 3.1 8B via Ollama) handle resume parsing, candidate scoring, outreach drafting and career coaching. Load-tested at 100 concurrent users.
