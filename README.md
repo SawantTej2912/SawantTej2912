@@ -29,7 +29,7 @@ I build end-to-end AI and data systems — from LLM agents and retrieval pipelin
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python · JavaScript · SQL · Kotlin · C#
+**Languages:** Python · JavaScript · SQL
 **ML / AI:** PyTorch · Hugging Face Transformers · scikit-learn · XGBoost · Ultralytics YOLO · LLM agents (Google ADK, MCP) · RAG & embeddings · Ollama
 **Data Engineering:** Apache Kafka · Apache Spark · Airflow · dbt · Snowflake · MLflow
 **Backend & Web:** FastAPI · Node.js · React · Streamlit
