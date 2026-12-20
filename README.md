@@ -6,7 +6,7 @@ I build production-minded AI and data systems: LLM apps grounded in real enterpr
 
 **Open to 2027 full-time roles:** AI / ML Engineer · AI Developer · Data Engineer · Software Engineer · Forward Deployed Engineer
 
-[LinkedIn](https://www.linkedin.com/in/tejas-n-sawant/)
+[LinkedIn](https://www.linkedin.com/in/tejas-n-sawant/) · [tejasnandkishor.sawant@sjsu.edu](mailto:tejasnandkishor.sawant@sjsu.edu)
 
 ---
 
@@ -94,4 +94,4 @@ A SparkML pipeline over **29GB+ / 11M+ rows** of Wikipedia revision history (**F
 
 ---
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/tejas-n-sawant/)
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/tejas-n-sawant/) or at [tejasnandkishor.sawant@sjsu.edu](mailto:tejasnandkishor.sawant@sjsu.edu)
